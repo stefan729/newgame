@@ -1,1 +1,68 @@
-[]
+[
+  {
+    "name": "熬夜研究生",
+    "intro": "論文寫到半夜，靠鍋貼續命",
+    "budget": 95,
+    "wants": [
+      "招牌鍋貼",
+      "豆漿"
+    ],
+    "hates": null,
+    "days": [
+      1,
+      2,
+      3
+    ],
+    "count": 6,
+    "lines": {
+      "bought": "吃飽了，再戰三章！",
+      "hated_on_menu": "今天沒胃口，先回實驗室。",
+      "not_on_menu": "沒有招牌？論文寫不下去了。",
+      "sold_out": "賣完了？今晚只能喝咖啡。",
+      "too_expensive": "研究生津貼不夠啦。"
+    }
+  },
+  {
+    "name": "省錢大一生",
+    "intro": "月底了，錢包比考卷還空",
+    "budget": 45,
+    "wants": [
+      "酸辣湯",
+      "紅茶"
+    ],
+    "hates": "玉米鍋貼",
+    "days": [
+      2,
+      4
+    ],
+    "count": 5,
+    "lines": {
+      "bought": "一碗熱湯，月底有救了。",
+      "hated_on_menu": "玉米味好重，我先閃了。",
+      "not_on_menu": "沒有酸辣湯？那我回宿舍。",
+      "sold_out": "湯賣完了，好想哭。",
+      "too_expensive": "太貴了，媽媽還沒匯錢。"
+    }
+  },
+  {
+    "name": "素食社社長",
+    "intro": "吃素十年，只吃玉米口味",
+    "budget": 80,
+    "wants": [
+      "玉米鍋貼"
+    ],
+    "hates": "招牌鍋貼",
+    "days": [
+      3,
+      5
+    ],
+    "count": 4,
+    "lines": {
+      "bought": "玉米的最對味，謝謝！",
+      "hated_on_menu": "有招牌肉餡，我不進去了。",
+      "not_on_menu": "沒有玉米口味，我吃不了。",
+      "sold_out": "玉米賣完了，下次早點來。",
+      "too_expensive": "這價格，社費撐不住。"
+    }
+  }
+]
