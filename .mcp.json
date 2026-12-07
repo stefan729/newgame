@@ -1,15 +1,15 @@
 {
-  "//": "專案層 MCP 設定。用 Claude Code 打開這個資料夾時會問你是否啟用；啟用後輸入 /mcp 應該看到 chrome-devtools。它讓 AI 能自己打開 http://localhost:5180、操作遊戲、讀 console、截圖。",
+  "//": "專案層 MCP 設定。用 Claude Code 打開這個資料夾時會問你是否啟用；啟用後輸入 /mcp 應該看到 chrome-devtools 和 memory。chrome-devtools 讓 AI 能自己打開 http://localhost:5180、操作遊戲、讀 console、截圖。memory 讓 AI 把實驗結果存成知識圖譜，下次開新對話也讀得到；記憶檔存在使用者家目錄的 .claude/gyoza-memory.jsonl（~ 由 memory server 自動換成各自電腦的家目錄），不在專案裡、不會進 Git。兩個 server 都用 npx -y 在需要時自動下載，不用 npm install。",
   "mcpServers": {
     "chrome-devtools": {
       "command": "npx",
-      "args": ["chrome-devtools-mcp@latest"]
+      "args": ["-y", "chrome-devtools-mcp@latest"]
     },
     "memory": {
       "command": "npx",
       "args": ["-y", "@modelcontextprotocol/server-memory"],
       "env": {
-        "MEMORY_FILE_PATH": "C:/Users/NTPU/.claude-memory/gyoza-memory.jsonl"
+        "MEMORY_FILE_PATH": "~/.claude/gyoza-memory.jsonl"
       }
     }
   }
